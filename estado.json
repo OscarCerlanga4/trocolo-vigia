@@ -47,12 +47,12 @@
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-24 23:15",
   "vivo": false,
-  "vod": "2942547224"
+  "vod": "2943535949"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-11-28 18:21",
-  "vivo": true,
-  "vod": "2942278761"
+  "vivo": false,
+  "vod": "2943330566"
  },
  "twitch/elmariana": {
   "titulo": "ElMariana (live) 2026-11-27 01:54",
@@ -75,12 +75,12 @@
   "vod": "2941530066"
  },
  "twitch/juansguarnizo": {
-  "titulo": "juansguarnizo (live) 2026-11-28 18:21",
+  "titulo": "juansguarnizo (live) 2026-11-28 23:52",
   "vivo": true,
   "vod": "2942419839"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-11-28 18:21",
+  "titulo": "knekro (live) 2026-11-28 23:52",
   "vivo": true,
   "vod": "2942282150"
  },
@@ -100,19 +100,19 @@
   "vod": "2942718124"
  },
  "twitch/rubius": {
-  "titulo": "Rubius (live) 2026-11-28 18:21",
+  "titulo": "Rubius (live) 2026-11-28 23:52",
   "vivo": true,
   "vod": "2941531941"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-11-27 01:54",
-  "vivo": false,
+  "titulo": "TheGrefg (live) 2026-11-28 23:52",
+  "vivo": true,
   "vod": "2941708106"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-11-28 18:21",
-  "vivo": true,
-  "vod": "2942250049"
+  "vivo": false,
+  "vod": "2943283937"
  },
  "twitch/willyrex": {
   "titulo": "",
@@ -122,6 +122,6 @@
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-11-28 10:25",
   "vivo": false,
-  "vod": "2942090409"
+  "vod": "2943103687"
  }
 }
