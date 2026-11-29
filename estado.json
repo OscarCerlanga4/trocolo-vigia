@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "DUO @Yuyos1 HASTA IRME A ESPAÑA - !TLS 2026-11-28 10:25",
-  "vivo": false,
+  "titulo": "BOOTCAMP ESPAÑA DIA 1 2026-11-29 14:33",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -85,8 +85,8 @@
   "vod": "2943365952"
  },
  "twitch/mixwell": {
-  "titulo": "Mixwell (live) 2026-11-22 18:41",
-  "vivo": false,
+  "titulo": "Mixwell (live) 2026-11-29 14:33",
+  "vivo": true,
   "vod": "2940543880"
  },
  "twitch/quackity": {
@@ -110,8 +110,8 @@
   "vod": "2943503923"
  },
  "twitch/vegetta777": {
-  "titulo": "VEGETTA777 (live) 2026-11-28 18:21",
-  "vivo": false,
+  "titulo": "VEGETTA777 (live) 2026-11-29 14:33",
+  "vivo": true,
   "vod": "2943283937"
  },
  "twitch/willyrex": {
@@ -120,8 +120,8 @@
   "vod": "2937354338"
  },
  "twitch/zeling": {
-  "titulo": "Zeling (live) 2026-11-28 10:25",
-  "vivo": false,
+  "titulo": "Zeling (live) 2026-11-29 14:33",
+  "vivo": true,
   "vod": "2943103687"
  }
 }
