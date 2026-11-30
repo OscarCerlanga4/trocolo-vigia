@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "BOOTCAMP ESPAÑA DIA 1 | Scrims vs Desqualificats (ElmiilloR) 18Hrs. Arg 2026-11-29 21:55",
-  "vivo": false,
+  "titulo": "BOOTCAMP ESPAÑA DIA 2 | TORNEO VS MANOLITO 12Hrs. Arg 2026-11-30 13:30",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -16,12 +16,12 @@
  },
  "kick/robleis": {
   "titulo": "HOY VUELVE EL SOSERISMO COMPLETO (directo solo para soseristas) 2026-11-30 03:08",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/spreen": {
   "titulo": "🚧 🌴 BUEN DOMINGO🌴 🚧 2026-11-30 03:08",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/westcol": {
@@ -106,8 +106,8 @@
  },
  "twitch/thegrefg": {
   "titulo": "TheGrefg (live) 2026-11-30 03:08",
-  "vivo": true,
-  "vod": "2943503923"
+  "vivo": false,
+  "vod": "2944654351"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-11-29 14:33",
