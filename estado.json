@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "BOOTCAMP ESPAÑA DIA 1 | Scrims vs Desqualificats (ElmiilloR) 18Hrs. Arg 2026-11-29 21:55",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -15,13 +15,13 @@
   "vod": null
  },
  "kick/robleis": {
-  "titulo": "HOY VUELVE EL SOSERISMO COMPLETO (directo solo para soseristas) 2026-11-29 21:55",
+  "titulo": "HOY VUELVE EL SOSERISMO COMPLETO (directo solo para soseristas) 2026-11-30 03:08",
   "vivo": true,
   "vod": null
  },
  "kick/spreen": {
-  "titulo": "🚧 🌴 HOY LE METEMOS AL GTA VI 🌴 🚧 65% 2026-11-26 00:08",
-  "vivo": false,
+  "titulo": "🚧 🌴 BUEN DOMINGO🌴 🚧 2026-11-30 03:08",
+  "vivo": true,
   "vod": null
  },
  "kick/westcol": {
@@ -46,8 +46,8 @@
  },
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-29 21:55",
-  "vivo": true,
-  "vod": "2943535949"
+  "vivo": false,
+  "vod": "2944655269"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-11-28 18:21",
@@ -61,8 +61,8 @@
  },
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-11-29 21:55",
-  "vivo": true,
-  "vod": "2942408649"
+  "vivo": false,
+  "vod": "2944480326"
  },
  "twitch/ibai": {
   "titulo": "",
@@ -101,11 +101,11 @@
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-11-29 21:55",
-  "vivo": true,
-  "vod": "2943416430"
+  "vivo": false,
+  "vod": "2944524924"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-11-29 21:55",
+  "titulo": "TheGrefg (live) 2026-11-30 03:08",
   "vivo": true,
   "vod": "2943503923"
  },
@@ -122,6 +122,6 @@
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-11-29 14:33",
   "vivo": false,
-  "vod": "2943103687"
+  "vod": "2944156407"
  }
 }
