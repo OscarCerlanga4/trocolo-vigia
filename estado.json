@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "SOLO Q EN EUW | 2-0 VS NISSAXTER | MAÑANA 18HS VS TH3ANTONIO | !partidos 2026-12-04 09:55",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -32,11 +32,11 @@
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-02 17:50",
   "vivo": false,
-  "vod": "2948037686"
+  "vod": "2948998142"
  },
  "twitch/alexby11": {
-  "titulo": "Alexby11 (live) 2026-12-03 19:06",
-  "vivo": false,
+  "titulo": "Alexby11 (live) 2026-12-04 18:46",
+  "vivo": true,
   "vod": "2948043374"
  },
  "twitch/auronplay": {
@@ -50,8 +50,8 @@
   "vod": "2944655269"
  },
  "twitch/djmariio": {
-  "titulo": "DjMaRiiO (live) 2026-12-03 19:06",
-  "vivo": false,
+  "titulo": "DjMaRiiO (live) 2026-12-04 18:46",
+  "vivo": true,
   "vod": "2948129086"
  },
  "twitch/elmariana": {
@@ -80,8 +80,8 @@
   "vod": "2948154203"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-03 19:06",
-  "vivo": false,
+  "titulo": "knekro (live) 2026-12-04 18:45",
+  "vivo": true,
   "vod": "2948072124"
  },
  "twitch/mixwell": {
@@ -112,12 +112,12 @@
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-02 17:50",
   "vivo": false,
-  "vod": "2948023586"
+  "vod": "2948916715"
  },
  "twitch/willyrex": {
   "titulo": "",
   "vivo": false,
-  "vod": "2937354338"
+  "vod": "2948882891"
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-11-29 14:33",
