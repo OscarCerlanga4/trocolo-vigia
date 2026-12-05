@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "GANAMOS VS EL TEAM TH3ANTONIO | DOMINGO 18HS ARG VS EL TEAM WERLYB | !partidos !roster !povs 2026-12-05 01:25",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -16,12 +16,12 @@
  },
  "kick/robleis": {
   "titulo": "EMPIEZA LO BUENO. 2026-12-05 01:25",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/spreen": {
   "titulo": "TERMINAMOS EL GTA (90%) 2026-12-05 01:25",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/westcol": {
@@ -37,7 +37,7 @@
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-04 18:46",
   "vivo": false,
-  "vod": "2948043374"
+  "vod": "2949018135"
  },
  "twitch/auronplay": {
   "titulo": "auronplay (live) 2026-11-26 18:29",
@@ -47,7 +47,7 @@
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-29 21:55",
   "vivo": false,
-  "vod": "2944655269"
+  "vod": "2949171790"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-04 18:46",
@@ -96,8 +96,8 @@
  },
  "twitch/rivers_gg": {
   "titulo": "rivers_gg (live) 2026-12-05 01:25",
-  "vivo": true,
-  "vod": "2946641179"
+  "vivo": false,
+  "vod": "2949422890"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-02 17:50",
@@ -106,8 +106,8 @@
  },
  "twitch/thegrefg": {
   "titulo": "TheGrefg (live) 2026-12-05 01:25",
-  "vivo": true,
-  "vod": "2948421803"
+  "vivo": false,
+  "vod": "2949143702"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-02 17:50",
@@ -120,8 +120,8 @@
   "vod": "2948882891"
  },
  "twitch/zeling": {
-  "titulo": "Zeling (live) 2026-11-29 14:33",
-  "vivo": false,
+  "titulo": "Zeling (live) 2026-12-05 09:33",
+  "vivo": true,
   "vod": "2944156407"
  }
 }
