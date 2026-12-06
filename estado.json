@@ -42,7 +42,7 @@
  "twitch/auronplay": {
   "titulo": "auronplay (live) 2026-11-26 18:29",
   "vivo": false,
-  "vod": "2946200240"
+  "vod": "2951190901"
  },
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-29 21:55",
@@ -70,8 +70,8 @@
   "vod": "2949860512"
  },
  "twitch/illojuan": {
-  "titulo": "IlloJuan (live) 2026-12-06 00:25",
-  "vivo": false,
+  "titulo": "IlloJuan (live) 2026-12-06 23:06",
+  "vivo": true,
   "vod": "2950164014"
  },
  "twitch/juansguarnizo": {
@@ -80,7 +80,7 @@
   "vod": "2950498360"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-06 16:56",
+  "titulo": "knekro (live) 2026-12-06 23:06",
   "vivo": true,
   "vod": "2948991290"
  },
@@ -100,13 +100,13 @@
   "vod": "2949422890"
  },
  "twitch/rubius": {
-  "titulo": "Rubius (live) 2026-12-05 18:23",
-  "vivo": false,
+  "titulo": "Rubius (live) 2026-12-06 23:06",
+  "vivo": true,
   "vod": "2950034949"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-05 18:23",
-  "vivo": false,
+  "titulo": "TheGrefg (live) 2026-12-06 23:06",
+  "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
