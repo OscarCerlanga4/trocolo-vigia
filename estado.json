@@ -80,8 +80,8 @@
   "vod": "2950498360"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-04 18:45",
-  "vivo": false,
+  "titulo": "knekro (live) 2026-12-06 16:56",
+  "vivo": true,
   "vod": "2948991290"
  },
  "twitch/mixwell": {
@@ -122,6 +122,6 @@
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-05 09:33",
   "vivo": false,
-  "vod": "2944156407"
+  "vod": "2950879019"
  }
 }
