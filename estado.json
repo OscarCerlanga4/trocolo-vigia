@@ -5,7 +5,7 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "(0-0) SCRIM VS ELMILLOR (BO3) - DEFENDIENDO A LATAM │ !partidos !roster !povs 2026-12-05 18:23",
+  "titulo": "LE GANAMOS A ELMILLOR - NO PUEDEN CON LATAM │ MAÑANA VS WERLYB 18HS ARG │ !partidos 2026-12-06 00:25",
   "vivo": true,
   "vod": null
  },
@@ -16,7 +16,7 @@
  },
  "kick/robleis": {
   "titulo": "⭐ TOKEN X10 ⭐ NUEVA TEMPORADA DE FORTNITE ⭐ SABADO ⭐ JUEGUITOS ⭐ 2026-12-05 18:23",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/spreen": {
@@ -47,7 +47,7 @@
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-29 21:55",
   "vivo": false,
-  "vod": "2949171790"
+  "vod": "2950363072"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-04 18:46",
@@ -66,17 +66,17 @@
  },
  "twitch/ibai": {
   "titulo": "ibai (live) 2026-12-05 18:23",
-  "vivo": true,
-  "vod": "2946314423"
+  "vivo": false,
+  "vod": "2949860512"
  },
  "twitch/illojuan": {
-  "titulo": "IlloJuan (live) 2026-12-05 18:23",
+  "titulo": "IlloJuan (live) 2026-12-06 00:25",
   "vivo": true,
   "vod": "2948110779"
  },
  "twitch/juansguarnizo": {
-  "titulo": "juansguarnizo (live) 2026-12-03 19:06",
-  "vivo": false,
+  "titulo": "juansguarnizo (live) 2026-12-06 00:25",
+  "vivo": true,
   "vod": "2948154203"
  },
  "twitch/knekro": {
@@ -101,13 +101,13 @@
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-05 18:23",
-  "vivo": true,
+  "vivo": false,
   "vod": "2947213976"
  },
  "twitch/thegrefg": {
   "titulo": "TheGrefg (live) 2026-12-05 18:23",
-  "vivo": true,
-  "vod": "2949143702"
+  "vivo": false,
+  "vod": "2950016029"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-02 17:50",
