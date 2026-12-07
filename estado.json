@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "LATAM ESTA BIEN - SOLOQ SUBIENDO LA SMURF EN EU WEST 2026-12-07 04:12",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -16,7 +16,7 @@
  },
  "kick/robleis": {
   "titulo": "DOMINGO SOSERISTA 2026-12-07 04:12",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/spreen": {
@@ -26,7 +26,7 @@
  },
  "kick/westcol": {
   "titulo": "NAVIGANG REINCORPORANDO 2026-12-07 04:12",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "twitch/agustin51": {
@@ -105,7 +105,7 @@
   "vod": "2951224281"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-07 04:12",
+  "titulo": "TheGrefg (live) 2026-12-07 15:38",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -122,6 +122,6 @@
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-05 09:33",
   "vivo": false,
-  "vod": "2950879019"
+  "vod": "2951891353"
  }
 }
