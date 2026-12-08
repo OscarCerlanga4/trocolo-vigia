@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "LATAM ESTA BIEN - SOLOQ SUBIENDO LA SMURF EN EU WEST 2026-12-07 04:12",
-  "vivo": false,
+  "titulo": "SOLOQ EN EUW HASTA MASTER - MAÑANA XOKEROS VS TEAM ABBY | !elo !partidos 2026-12-08 04:38",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -25,14 +25,14 @@
   "vod": null
  },
  "kick/westcol": {
-  "titulo": "NAVIGANG REINCORPORANDO 2026-12-07 04:12",
-  "vivo": false,
+  "titulo": "NAVIGANG DIA 5 ESPECIAL VELITAS 2026-12-08 04:38",
+  "vivo": true,
   "vod": null
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-02 17:50",
   "vivo": false,
-  "vod": "2948998142"
+  "vod": "2952102736"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-04 18:46",
@@ -47,7 +47,7 @@
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-29 21:55",
   "vivo": false,
-  "vod": "2950363072"
+  "vod": "2952232245"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-04 18:46",
@@ -82,7 +82,7 @@
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-06 23:06",
   "vivo": false,
-  "vod": "2951125577"
+  "vod": "2952054944"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-11-29 14:33",
@@ -95,17 +95,17 @@
   "vod": "2941627005"
  },
  "twitch/rivers_gg": {
-  "titulo": "rivers_gg (live) 2026-12-05 01:25",
-  "vivo": false,
+  "titulo": "rivers_gg (live) 2026-12-08 04:38",
+  "vivo": true,
   "vod": "2949422890"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-06 23:06",
   "vivo": false,
-  "vod": "2951224281"
+  "vod": "2952171696"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-07 15:38",
+  "titulo": "TheGrefg (live) 2026-12-08 04:38",
   "vivo": true,
   "vod": "2950016029"
  },
