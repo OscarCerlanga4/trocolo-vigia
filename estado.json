@@ -5,7 +5,7 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "SOLOQ EN EUW HASTA MASTER - MAÑANA XOKEROS VS TEAM ABBY | !elo !partidos 2026-12-08 04:38",
+  "titulo": "DUO @NATERUU HASTA MASTER - HOY 16:00 h (ARG) VS TEAM ABBY | !elo !partidos 2026-12-08 15:55",
   "vivo": true,
   "vod": null
  },
@@ -26,12 +26,12 @@
  },
  "kick/westcol": {
   "titulo": "NAVIGANG DIA 5 ESPECIAL VELITAS 2026-12-08 04:38",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "twitch/agustin51": {
-  "titulo": "agustin51 (live) 2026-12-02 17:50",
-  "vivo": false,
+  "titulo": "agustin51 (live) 2026-12-08 15:55",
+  "vivo": true,
   "vod": "2952102736"
  },
  "twitch/alexby11": {
@@ -62,7 +62,7 @@
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-12-03 19:06",
   "vivo": false,
-  "vod": "2948176837"
+  "vod": "2952075314"
  },
  "twitch/ibai": {
   "titulo": "ibai (live) 2026-12-05 18:23",
@@ -77,11 +77,11 @@
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-06 00:25",
   "vivo": false,
-  "vod": "2950498360"
+  "vod": "2952073864"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-06 23:06",
-  "vivo": false,
+  "titulo": "knekro (live) 2026-12-08 15:55",
+  "vivo": true,
   "vod": "2952054944"
  },
  "twitch/mixwell": {
@@ -96,8 +96,8 @@
  },
  "twitch/rivers_gg": {
   "titulo": "rivers_gg (live) 2026-12-08 04:38",
-  "vivo": true,
-  "vod": "2949422890"
+  "vivo": false,
+  "vod": "2952476609"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-06 23:06",
@@ -105,7 +105,7 @@
   "vod": "2952171696"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-08 04:38",
+  "titulo": "TheGrefg (live) 2026-12-08 15:55",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -115,13 +115,13 @@
   "vod": "2948916715"
  },
  "twitch/willyrex": {
-  "titulo": "",
-  "vivo": false,
+  "titulo": "Willyrex (live) 2026-12-08 15:55",
+  "vivo": true,
   "vod": "2948882891"
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-05 09:33",
   "vivo": false,
-  "vod": "2951891353"
+  "vod": "2952787982"
  }
 }
