@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "DUO @NATERUU HASTA MASTER - HOY 16:00 h (ARG) VS TEAM ABBY | !elo !partidos 2026-12-08 15:55",
-  "vivo": false,
+  "titulo": "SOLOQ MAÑANERO - SUBIENDO SMURF EU WEST | !elo !partidos 2026-12-09 13:39",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -26,7 +26,7 @@
  },
  "kick/westcol": {
   "titulo": "NAVIGANG DIA 6 DEPORTIVO 2026-12-09 01:39",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "twitch/agustin51": {
@@ -76,8 +76,8 @@
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-09 01:39",
-  "vivo": true,
-  "vod": "2952073864"
+  "vivo": false,
+  "vod": "2953060337"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-08 15:55",
@@ -96,8 +96,8 @@
  },
  "twitch/rivers_gg": {
   "titulo": "rivers_gg (live) 2026-12-09 01:39",
-  "vivo": true,
-  "vod": "2952476609"
+  "vivo": false,
+  "vod": "2953377005"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-06 23:06",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-09 01:39",
+  "titulo": "TheGrefg (live) 2026-12-09 13:39",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -120,8 +120,8 @@
   "vod": "2952914620"
  },
  "twitch/zeling": {
-  "titulo": "Zeling (live) 2026-12-05 09:33",
-  "vivo": false,
+  "titulo": "Zeling (live) 2026-12-09 13:39",
+  "vivo": true,
   "vod": "2952787982"
  }
 }
