@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "DUO @NATERUU HASTA MASTER - HOY 16:00 h (ARG) VS TEAM ABBY | !elo !partidos 2026-12-08 15:55",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -25,14 +25,14 @@
   "vod": null
  },
  "kick/westcol": {
-  "titulo": "NAVIGANG DIA 5 ESPECIAL VELITAS 2026-12-08 04:38",
-  "vivo": false,
+  "titulo": "NAVIGANG DIA 6 DEPORTIVO 2026-12-09 01:39",
+  "vivo": true,
   "vod": null
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-08 15:55",
-  "vivo": true,
-  "vod": "2952102736"
+  "vivo": false,
+  "vod": "2952947235"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-04 18:46",
@@ -42,12 +42,12 @@
  "twitch/auronplay": {
   "titulo": "auronplay (live) 2026-11-26 18:29",
   "vivo": false,
-  "vod": "2951190901"
+  "vod": "2952994789"
  },
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-29 21:55",
   "vivo": false,
-  "vod": "2952232245"
+  "vod": "2953164031"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-04 18:46",
@@ -72,17 +72,17 @@
  "twitch/illojuan": {
   "titulo": "IlloJuan (live) 2026-12-06 23:06",
   "vivo": false,
-  "vod": "2951235105"
+  "vod": "2952981224"
  },
  "twitch/juansguarnizo": {
-  "titulo": "juansguarnizo (live) 2026-12-06 00:25",
-  "vivo": false,
+  "titulo": "juansguarnizo (live) 2026-12-09 01:39",
+  "vivo": true,
   "vod": "2952073864"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-08 15:55",
-  "vivo": true,
-  "vod": "2952054944"
+  "vivo": false,
+  "vod": "2952905492"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-11-29 14:33",
@@ -95,17 +95,17 @@
   "vod": "2941627005"
  },
  "twitch/rivers_gg": {
-  "titulo": "rivers_gg (live) 2026-12-08 04:38",
-  "vivo": false,
+  "titulo": "rivers_gg (live) 2026-12-09 01:39",
+  "vivo": true,
   "vod": "2952476609"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-06 23:06",
   "vivo": false,
-  "vod": "2952171696"
+  "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-08 15:55",
+  "titulo": "TheGrefg (live) 2026-12-09 01:39",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -116,8 +116,8 @@
  },
  "twitch/willyrex": {
   "titulo": "Willyrex (live) 2026-12-08 15:55",
-  "vivo": true,
-  "vod": "2948882891"
+  "vivo": false,
+  "vod": "2952914620"
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-05 09:33",
