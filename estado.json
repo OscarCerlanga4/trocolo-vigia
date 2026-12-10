@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "SOLOQ MAÑANERO - SUBIENDO SMURF EU WEST | !elo !partidos 2026-12-09 13:39",
-  "vivo": false,
+  "titulo": "SOLOQ EN EUW HASTA MASTER | !elo !partidos 2026-12-10 20:12",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -25,14 +25,14 @@
   "vod": null
  },
  "kick/westcol": {
-  "titulo": "NAVIGANG DIA 7 DIA DE VIDEOGAMES 2026-12-10 04:37",
+  "titulo": "NAVIGANG DIA 8 #WESTKOAJ 2026-12-10 20:12",
   "vivo": true,
   "vod": null
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-08 15:55",
   "vivo": false,
-  "vod": "2952947235"
+  "vod": "2954761710"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-04 18:46",
@@ -60,7 +60,7 @@
   "vod": "2938844374"
  },
  "twitch/elxokas": {
-  "titulo": "elxokas (live) 2026-12-10 04:37",
+  "titulo": "elxokas (live) 2026-12-10 20:12",
   "vivo": true,
   "vod": "2952075314"
  },
@@ -80,18 +80,18 @@
   "vod": "2954078745"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-08 15:55",
-  "vivo": false,
+  "titulo": "knekro (live) 2026-12-10 20:12",
+  "vivo": true,
   "vod": "2953918965"
  },
  "twitch/mixwell": {
-  "titulo": "Mixwell (live) 2026-11-29 14:33",
-  "vivo": false,
+  "titulo": "Mixwell (live) 2026-12-10 20:12",
+  "vivo": true,
   "vod": "2945335251"
  },
  "twitch/quackity": {
-  "titulo": "",
-  "vivo": false,
+  "titulo": "Quackity (live) 2026-12-10 20:12",
+  "vivo": true,
   "vod": "2954099131"
  },
  "twitch/rivers_gg": {
@@ -105,14 +105,14 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-10 04:37",
+  "titulo": "TheGrefg (live) 2026-12-10 20:12",
   "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-02 17:50",
   "vivo": false,
-  "vod": "2953832296"
+  "vod": "2954745853"
  },
  "twitch/willyrex": {
   "titulo": "Willyrex (live) 2026-12-08 15:55",
@@ -122,6 +122,6 @@
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-09 13:39",
   "vivo": false,
-  "vod": "2952787982"
+  "vod": "2954197639"
  }
 }
