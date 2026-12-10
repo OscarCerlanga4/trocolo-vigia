@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "SOLOQ MAÑANERO - SUBIENDO SMURF EU WEST | !elo !partidos 2026-12-09 13:39",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -25,8 +25,8 @@
   "vod": null
  },
  "kick/westcol": {
-  "titulo": "NAVIGANG DIA 6 DEPORTIVO 2026-12-09 01:39",
-  "vivo": false,
+  "titulo": "NAVIGANG DIA 7 DIA DE VIDEOGAMES 2026-12-10 04:37",
+  "vivo": true,
   "vod": null
  },
  "twitch/agustin51": {
@@ -60,8 +60,8 @@
   "vod": "2938844374"
  },
  "twitch/elxokas": {
-  "titulo": "elxokas (live) 2026-12-03 19:06",
-  "vivo": false,
+  "titulo": "elxokas (live) 2026-12-10 04:37",
+  "vivo": true,
   "vod": "2952075314"
  },
  "twitch/ibai": {
@@ -72,17 +72,17 @@
  "twitch/illojuan": {
   "titulo": "IlloJuan (live) 2026-12-06 23:06",
   "vivo": false,
-  "vod": "2952981224"
+  "vod": "2953862583"
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-09 01:39",
   "vivo": false,
-  "vod": "2953060337"
+  "vod": "2954078745"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-08 15:55",
   "vivo": false,
-  "vod": "2952905492"
+  "vod": "2953918965"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-11-29 14:33",
@@ -92,12 +92,12 @@
  "twitch/quackity": {
   "titulo": "",
   "vivo": false,
-  "vod": "2941627005"
+  "vod": "2954099131"
  },
  "twitch/rivers_gg": {
   "titulo": "rivers_gg (live) 2026-12-09 01:39",
   "vivo": false,
-  "vod": "2953377005"
+  "vod": "2954252237"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-06 23:06",
@@ -105,14 +105,14 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-09 13:39",
+  "titulo": "TheGrefg (live) 2026-12-10 04:37",
   "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-02 17:50",
   "vivo": false,
-  "vod": "2948916715"
+  "vod": "2953832296"
  },
  "twitch/willyrex": {
   "titulo": "Willyrex (live) 2026-12-08 15:55",
@@ -121,7 +121,7 @@
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-09 13:39",
-  "vivo": true,
+  "vivo": false,
   "vod": "2952787982"
  }
 }
