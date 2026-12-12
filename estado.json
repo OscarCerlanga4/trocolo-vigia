@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "ULTIMO DIA SOLO Q MASTER - LLEGANDO A 300 LP 2026-12-11 10:22",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -25,8 +25,8 @@
   "vod": null
  },
  "kick/westcol": {
-  "titulo": "NAVIGANG DIA 8 #WESTKOAJ 2026-12-10 20:12",
-  "vivo": false,
+  "titulo": "NAVIGANG DIA 9 RETOS 2026-12-12 03:36",
+  "vivo": true,
   "vod": null
  },
  "twitch/agustin51": {
@@ -47,7 +47,7 @@
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-11-29 21:55",
   "vivo": false,
-  "vod": "2955005174"
+  "vod": "2955860144"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-04 18:46",
@@ -62,7 +62,7 @@
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-12-10 20:12",
   "vivo": false,
-  "vod": "2954788521"
+  "vod": "2955775665"
  },
  "twitch/ibai": {
   "titulo": "ibai (live) 2026-12-05 18:23",
@@ -82,22 +82,22 @@
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-10 20:12",
   "vivo": false,
-  "vod": "2954780749"
+  "vod": "2955771552"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-10 20:12",
   "vivo": false,
-  "vod": "2954856668"
+  "vod": "2955780535"
  },
  "twitch/quackity": {
   "titulo": "Quackity (live) 2026-12-10 20:12",
   "vivo": false,
-  "vod": "2954901285"
+  "vod": "2955924702"
  },
  "twitch/rivers_gg": {
   "titulo": "rivers_gg (live) 2026-12-09 01:39",
   "vivo": false,
-  "vod": "2954252237"
+  "vod": "2956007063"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-06 23:06",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-11 10:22",
+  "titulo": "TheGrefg (live) 2026-12-12 03:36",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -117,7 +117,7 @@
  "twitch/willyrex": {
   "titulo": "Willyrex (live) 2026-12-08 15:55",
   "vivo": false,
-  "vod": "2952914620"
+  "vod": "2955697820"
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-09 13:39",
