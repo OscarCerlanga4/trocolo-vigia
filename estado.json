@@ -26,17 +26,17 @@
  },
  "kick/westcol": {
   "titulo": "NAVIGANG DIA 9 RETOS 2026-12-12 03:36",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-08 15:55",
   "vivo": false,
-  "vod": "2954761710"
+  "vod": "2955675913"
  },
  "twitch/alexby11": {
-  "titulo": "Alexby11 (live) 2026-12-04 18:46",
-  "vivo": false,
+  "titulo": "Alexby11 (live) 2026-12-12 18:54",
+  "vivo": true,
   "vod": "2949018135"
  },
  "twitch/auronplay": {
@@ -72,7 +72,7 @@
  "twitch/illojuan": {
   "titulo": "IlloJuan (live) 2026-12-06 23:06",
   "vivo": false,
-  "vod": "2955097211"
+  "vod": "2955863720"
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-09 01:39",
@@ -80,8 +80,8 @@
   "vod": "2954078745"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-10 20:12",
-  "vivo": false,
+  "titulo": "knekro (live) 2026-12-12 18:54",
+  "vivo": true,
   "vod": "2955771552"
  },
  "twitch/mixwell": {
@@ -105,13 +105,13 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-12 03:36",
+  "titulo": "TheGrefg (live) 2026-12-12 18:54",
   "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
-  "titulo": "VEGETTA777 (live) 2026-12-02 17:50",
-  "vivo": false,
+  "titulo": "VEGETTA777 (live) 2026-12-12 18:54",
+  "vivo": true,
   "vod": "2954745853"
  },
  "twitch/willyrex": {
