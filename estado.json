@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "ULTIMO DIA SOLO Q MASTER - LLEGANDO A 300 LP 2026-12-11 10:22",
-  "vivo": false,
+  "titulo": "DE NUEVO EN ARGENTINA - SE VIENE ALIANZA CON RIOT - SOLOBOOM para chillear 2026-12-13 23:29",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -25,19 +25,19 @@
   "vod": null
  },
  "kick/westcol": {
-  "titulo": "NAVIGANG DIA 9 RETOS 2026-12-12 03:36",
-  "vivo": false,
+  "titulo": "NAVIGANG DIA 11 | LA GRAN BODA DE LA GANGA 2026-12-13 23:29",
+  "vivo": true,
   "vod": null
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-08 15:55",
   "vivo": false,
-  "vod": "2955675913"
+  "vod": "2957815752"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-12 18:54",
   "vivo": false,
-  "vod": "2949018135"
+  "vod": "2956740523"
  },
  "twitch/auronplay": {
   "titulo": "auronplay (live) 2026-11-26 18:29",
@@ -45,8 +45,8 @@
   "vod": "2952994789"
  },
  "twitch/cristinini": {
-  "titulo": "Cristinini (live) 2026-11-29 21:55",
-  "vivo": false,
+  "titulo": "Cristinini (live) 2026-12-13 23:29",
+  "vivo": true,
   "vod": "2956965890"
  },
  "twitch/djmariio": {
@@ -60,8 +60,8 @@
   "vod": "2938844374"
  },
  "twitch/elxokas": {
-  "titulo": "elxokas (live) 2026-12-10 20:12",
-  "vivo": false,
+  "titulo": "elxokas (live) 2026-12-13 23:29",
+  "vivo": true,
   "vod": "2956868460"
  },
  "twitch/ibai": {
@@ -85,8 +85,8 @@
   "vod": "2956742179"
  },
  "twitch/mixwell": {
-  "titulo": "Mixwell (live) 2026-12-10 20:12",
-  "vivo": false,
+  "titulo": "Mixwell (live) 2026-12-13 23:29",
+  "vivo": true,
   "vod": "2957034706"
  },
  "twitch/quackity": {
@@ -105,23 +105,23 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-13 07:51",
+  "titulo": "TheGrefg (live) 2026-12-13 23:29",
   "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-12 18:54",
   "vivo": false,
-  "vod": "2954745853"
+  "vod": "2957676045"
  },
  "twitch/willyrex": {
   "titulo": "Willyrex (live) 2026-12-08 15:55",
   "vivo": false,
-  "vod": "2955697820"
+  "vod": "2957724815"
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-09 13:39",
   "vivo": false,
-  "vod": "2954197639"
+  "vod": "2957490922"
  }
 }
