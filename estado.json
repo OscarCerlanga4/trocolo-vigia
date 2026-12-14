@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "DE NUEVO EN ARGENTINA - SE VIENE ALIANZA CON RIOT - SOLOBOOM para chillear 2026-12-13 23:29",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -26,7 +26,7 @@
  },
  "kick/westcol": {
   "titulo": "NAVIGANG DIA 11 | LA GRAN BODA DE LA GANGA 2026-12-13 23:29",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "twitch/agustin51": {
@@ -46,8 +46,8 @@
  },
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-12-13 23:29",
-  "vivo": true,
-  "vod": "2956965890"
+  "vivo": false,
+  "vod": "2958036531"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-04 18:46",
@@ -61,8 +61,8 @@
  },
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-12-13 23:29",
-  "vivo": true,
-  "vod": "2956868460"
+  "vivo": false,
+  "vod": "2957801949"
  },
  "twitch/ibai": {
   "titulo": "ibai (live) 2026-12-05 18:23",
@@ -86,8 +86,8 @@
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-13 23:29",
-  "vivo": true,
-  "vod": "2957034706"
+  "vivo": false,
+  "vod": "2958070323"
  },
  "twitch/quackity": {
   "titulo": "Quackity (live) 2026-12-10 20:12",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-13 23:29",
+  "titulo": "TheGrefg (live) 2026-12-14 10:57",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -120,8 +120,8 @@
   "vod": "2957724815"
  },
  "twitch/zeling": {
-  "titulo": "Zeling (live) 2026-12-09 13:39",
-  "vivo": false,
+  "titulo": "Zeling (live) 2026-12-14 10:57",
+  "vivo": true,
   "vod": "2957490922"
  }
 }
