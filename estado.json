@@ -16,7 +16,7 @@
  },
  "kick/robleis": {
   "titulo": "MIERCOLES SOSERISTA Y CREANDO UN JUEGO DE 0?? 2026-12-17 02:47",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/spreen": {
@@ -56,8 +56,8 @@
  },
  "twitch/elmariana": {
   "titulo": "ElMariana (live) 2026-12-17 02:47",
-  "vivo": true,
-  "vod": "2938844374"
+  "vivo": false,
+  "vod": "2960868351"
  },
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-12-16 22:36",
@@ -76,8 +76,8 @@
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-17 02:47",
-  "vivo": true,
-  "vod": "2954078745"
+  "vivo": false,
+  "vod": "2960860666"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-16 22:36",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-17 02:47",
+  "titulo": "TheGrefg (live) 2026-12-17 08:56",
   "vivo": true,
   "vod": "2950016029"
  },
