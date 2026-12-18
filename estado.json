@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "STREAM HASTA PARENSE DE MANOS - SACO? │ !elo 2026-12-18 19:57",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -31,8 +31,8 @@
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-18 19:57",
-  "vivo": true,
-  "vod": "2961268680"
+  "vivo": false,
+  "vod": "2962108224"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-12 18:54",
@@ -51,8 +51,8 @@
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-18 19:57",
-  "vivo": true,
-  "vod": "2960472872"
+  "vivo": false,
+  "vod": "2962272663"
  },
  "twitch/elmariana": {
   "titulo": "ElMariana (live) 2026-12-18 02:39",
@@ -71,8 +71,8 @@
  },
  "twitch/illojuan": {
   "titulo": "IlloJuan (live) 2026-12-18 19:57",
-  "vivo": true,
-  "vod": "2961347166"
+  "vivo": false,
+  "vod": "2962173746"
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-17 23:29",
@@ -85,14 +85,14 @@
   "vod": "2961322313"
  },
  "twitch/mixwell": {
-  "titulo": "Mixwell (live) 2026-12-18 19:57",
+  "titulo": "Mixwell (live) 2026-12-18 23:25",
   "vivo": true,
   "vod": "2961396915"
  },
  "twitch/quackity": {
   "titulo": "Quackity (live) 2026-12-10 20:12",
   "vivo": false,
-  "vod": "2958794802"
+  "vod": "2962442394"
  },
  "twitch/rivers_gg": {
   "titulo": "rivers_gg (live) 2026-12-18 02:39",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-18 19:57",
+  "titulo": "TheGrefg (live) 2026-12-18 23:25",
   "vivo": true,
   "vod": "2950016029"
  },
