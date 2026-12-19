@@ -15,8 +15,8 @@
   "vod": null
  },
  "kick/robleis": {
-  "titulo": "EL SOSERISMO DICE HOLA Y CHAU 2026-12-18 02:39",
-  "vivo": false,
+  "titulo": "INCREMENTALES Y TERROR NAVIDEÑO 🎅🎄💀 2026-12-19 02:27",
+  "vivo": true,
   "vod": null
  },
  "kick/spreen": {
@@ -55,8 +55,8 @@
   "vod": "2962272663"
  },
  "twitch/elmariana": {
-  "titulo": "ElMariana (live) 2026-12-18 02:39",
-  "vivo": false,
+  "titulo": "ElMariana (live) 2026-12-19 02:27",
+  "vivo": true,
   "vod": "2960868351"
  },
  "twitch/elxokas": {
@@ -86,8 +86,8 @@
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-18 23:25",
-  "vivo": true,
-  "vod": "2961396915"
+  "vivo": false,
+  "vod": "2962333511"
  },
  "twitch/quackity": {
   "titulo": "Quackity (live) 2026-12-10 20:12",
@@ -95,8 +95,8 @@
   "vod": "2962442394"
  },
  "twitch/rivers_gg": {
-  "titulo": "rivers_gg (live) 2026-12-18 02:39",
-  "vivo": false,
+  "titulo": "rivers_gg (live) 2026-12-19 02:27",
+  "vivo": true,
   "vod": "2961662091"
  },
  "twitch/rubius": {
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-18 23:25",
+  "titulo": "TheGrefg (live) 2026-12-19 02:27",
   "vivo": true,
   "vod": "2950016029"
  },
