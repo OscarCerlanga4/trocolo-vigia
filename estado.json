@@ -5,7 +5,7 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "HABLEMOS DE PARENSE DE MANOS - IRL IRL IRL IRL 2026-12-19 18:41",
+  "titulo": "HABLEMOS DE PARENSE DE MANOS - IRL IRL IRL IRL 2026-12-19 21:45",
   "vivo": true,
   "vod": null
  },
@@ -45,8 +45,8 @@
   "vod": "2962216620"
  },
  "twitch/cristinini": {
-  "titulo": "Cristinini (live) 2026-12-13 23:29",
-  "vivo": false,
+  "titulo": "Cristinini (live) 2026-12-19 21:45",
+  "vivo": true,
   "vod": "2958036531"
  },
  "twitch/djmariio": {
@@ -57,7 +57,7 @@
  "twitch/elmariana": {
   "titulo": "ElMariana (live) 2026-12-19 02:27",
   "vivo": false,
-  "vod": "2960868351"
+  "vod": "2962597828"
  },
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-12-16 22:36",
@@ -71,8 +71,8 @@
  },
  "twitch/illojuan": {
   "titulo": "IlloJuan (live) 2026-12-19 18:41",
-  "vivo": true,
-  "vod": "2962173746"
+  "vivo": false,
+  "vod": "2963055647"
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-17 23:29",
@@ -80,7 +80,7 @@
   "vod": "2961560105"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-19 18:41",
+  "titulo": "knekro (live) 2026-12-19 21:44",
   "vivo": true,
   "vod": "2961322313"
  },
@@ -105,19 +105,19 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-19 18:41",
+  "titulo": "TheGrefg (live) 2026-12-19 21:44",
   "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-19 18:41",
-  "vivo": true,
-  "vod": "2962143017"
+  "vivo": false,
+  "vod": "2963114904"
  },
  "twitch/willyrex": {
   "titulo": "Willyrex (live) 2026-12-19 18:41",
-  "vivo": true,
-  "vod": "2960438414"
+  "vivo": false,
+  "vod": "2963056568"
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-16 15:04",
