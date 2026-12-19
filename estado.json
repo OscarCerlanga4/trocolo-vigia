@@ -70,8 +70,8 @@
   "vod": "2949860512"
  },
  "twitch/illojuan": {
-  "titulo": "IlloJuan (live) 2026-12-18 19:57",
-  "vivo": false,
+  "titulo": "IlloJuan (live) 2026-12-19 14:27",
+  "vivo": true,
   "vod": "2962173746"
  },
  "twitch/juansguarnizo": {
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-19 08:23",
+  "titulo": "TheGrefg (live) 2026-12-19 14:27",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -115,8 +115,8 @@
   "vod": "2962143017"
  },
  "twitch/willyrex": {
-  "titulo": "Willyrex (live) 2026-12-08 15:55",
-  "vivo": false,
+  "titulo": "Willyrex (live) 2026-12-19 14:27",
+  "vivo": true,
   "vod": "2960438414"
  },
  "twitch/zeling": {
