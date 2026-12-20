@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-20 04:52",
+  "titulo": "TheGrefg (live) 2026-12-20 10:35",
   "vivo": true,
   "vod": "2950016029"
  },
@@ -120,8 +120,8 @@
   "vod": "2963056568"
  },
  "twitch/zeling": {
-  "titulo": "Zeling (live) 2026-12-16 15:04",
-  "vivo": false,
+  "titulo": "Zeling (live) 2026-12-20 10:35",
+  "vivo": true,
   "vod": "2961984000"
  }
 }
