@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "VOLVEMOS FULL LOL LAS - apoyoooooo 2026-12-20 00:08",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -46,8 +46,8 @@
  },
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-12-20 00:08",
-  "vivo": true,
-  "vod": "2958036531"
+  "vivo": false,
+  "vod": "2963367907"
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-18 19:57",
@@ -81,8 +81,8 @@
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-20 00:07",
-  "vivo": true,
-  "vod": "2961322313"
+  "vivo": false,
+  "vod": "2963141212"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-18 23:25",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-20 00:07",
+  "titulo": "TheGrefg (live) 2026-12-20 04:52",
   "vivo": true,
   "vod": "2950016029"
  },
