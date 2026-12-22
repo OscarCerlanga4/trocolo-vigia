@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "- HOY UN HERMOSO LUNES ARRANCANDO CON MI INFALTABLE LOL 💚🐐 2026-12-21 23:49",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -21,7 +21,7 @@
  },
  "kick/spreen": {
   "titulo": "HOY JUGAMOS CON LOS WEBONES 2026-12-21 23:49",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/westcol": {
@@ -76,13 +76,13 @@
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-21 23:49",
-  "vivo": true,
-  "vod": "2964168401"
+  "vivo": false,
+  "vod": "2965244094"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-21 23:49",
-  "vivo": true,
-  "vod": "2964069163"
+  "vivo": false,
+  "vod": "2965022600"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-20 22:50",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-21 23:49",
+  "titulo": "TheGrefg (live) 2026-12-22 04:25",
   "vivo": true,
   "vod": "2950016029"
  },
