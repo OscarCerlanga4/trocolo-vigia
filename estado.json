@@ -6,7 +6,7 @@
  },
  "kick/coscu": {
   "titulo": "RECIEN LLEGO a BAIRES - PREVIA EVENTO TOP GLOBALES AWARDS 2026-12-23 22:16",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "kick/pereira7": {
@@ -15,8 +15,8 @@
   "vod": null
  },
  "kick/robleis": {
-  "titulo": "DEPILAMOS UN GIGANTE PELUDO Y TERROR NAVIDEÑO 🎄🎅⭐️ 2026-12-23 03:40",
-  "vivo": false,
+  "titulo": "no corto stream hasta terminar de depilar este gigante peludo... 2026-12-24 02:45",
+  "vivo": true,
   "vod": null
  },
  "kick/spreen": {
@@ -55,14 +55,14 @@
   "vod": "2966957396"
  },
  "twitch/elmariana": {
-  "titulo": "ElMariana (live) 2026-12-23 03:40",
-  "vivo": false,
+  "titulo": "ElMariana (live) 2026-12-24 02:45",
+  "vivo": true,
   "vod": "2966318913"
  },
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-12-23 22:16",
-  "vivo": true,
-  "vod": "2960502629"
+  "vivo": false,
+  "vod": "2967000964"
  },
  "twitch/ibai": {
   "titulo": "ibai (live) 2026-12-05 18:23",
@@ -71,18 +71,18 @@
  },
  "twitch/illojuan": {
   "titulo": "IlloJuan (live) 2026-12-23 22:16",
-  "vivo": true,
-  "vod": "2965961011"
+  "vivo": false,
+  "vod": "2966828208"
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-23 22:16",
-  "vivo": true,
-  "vod": "2966083785"
+  "vivo": false,
+  "vod": "2966956346"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-23 22:16",
-  "vivo": true,
-  "vod": "2965936363"
+  "vivo": false,
+  "vod": "2966849899"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-20 22:50",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-23 22:16",
+  "titulo": "TheGrefg (live) 2026-12-24 02:45",
   "vivo": true,
   "vod": "2950016029"
  },
