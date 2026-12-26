@@ -31,8 +31,8 @@
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-25 20:56",
-  "vivo": true,
-  "vod": "2967641255"
+  "vivo": false,
+  "vod": "2968552401"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-12 18:54",
@@ -51,8 +51,8 @@
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-25 20:56",
-  "vivo": true,
-  "vod": "2966957396"
+  "vivo": false,
+  "vod": "2968584046"
  },
  "twitch/elmariana": {
   "titulo": "ElMariana (live) 2026-12-24 02:45",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-25 20:56",
+  "titulo": "TheGrefg (live) 2026-12-26 00:57",
   "vivo": true,
   "vod": "2950016029"
  },
