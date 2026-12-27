@@ -26,13 +26,13 @@
  },
  "kick/westcol": {
   "titulo": "SE NOS FUE DICIEMBRE MUCHACHOS 2026-12-27 19:56",
-  "vivo": true,
+  "vivo": false,
   "vod": null
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-27 19:56",
-  "vivo": true,
-  "vod": "2968552401"
+  "vivo": false,
+  "vod": "2970269790"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-12 18:54",
@@ -41,8 +41,8 @@
  },
  "twitch/auronplay": {
   "titulo": "auronplay (live) 2026-12-27 19:56",
-  "vivo": true,
-  "vod": "2964084926"
+  "vivo": false,
+  "vod": "2970485750"
  },
  "twitch/cristinini": {
   "titulo": "Cristinini (live) 2026-12-20 22:50",
@@ -51,8 +51,8 @@
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2026-12-27 19:56",
-  "vivo": true,
-  "vod": "2968584046"
+  "vivo": false,
+  "vod": "2970415387"
  },
  "twitch/elmariana": {
   "titulo": "ElMariana (live) 2026-12-24 02:45",
@@ -75,12 +75,12 @@
   "vod": "2966828208"
  },
  "twitch/juansguarnizo": {
-  "titulo": "juansguarnizo (live) 2026-12-27 19:56",
+  "titulo": "juansguarnizo (live) 2026-12-27 23:33",
   "vivo": true,
   "vod": "2969503597"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-27 19:56",
+  "titulo": "knekro (live) 2026-12-27 23:33",
   "vivo": true,
   "vod": "2969404499"
  },
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-27 19:56",
+  "titulo": "TheGrefg (live) 2026-12-27 23:33",
   "vivo": true,
   "vod": "2950016029"
  },
