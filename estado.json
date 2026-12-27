@@ -25,12 +25,12 @@
   "vod": null
  },
  "kick/westcol": {
-  "titulo": "LA MARRANADA DE LA W TODA LA TARDE Y NOCHE 2026-12-23 03:40",
-  "vivo": false,
+  "titulo": "SE NOS FUE DICIEMBRE MUCHACHOS 2026-12-27 19:56",
+  "vivo": true,
   "vod": null
  },
  "twitch/agustin51": {
-  "titulo": "agustin51 (live) 2026-12-27 15:25",
+  "titulo": "agustin51 (live) 2026-12-27 19:56",
   "vivo": true,
   "vod": "2968552401"
  },
@@ -40,8 +40,8 @@
   "vod": "2965881288"
  },
  "twitch/auronplay": {
-  "titulo": "auronplay (live) 2026-12-20 15:49",
-  "vivo": false,
+  "titulo": "auronplay (live) 2026-12-27 19:56",
+  "vivo": true,
   "vod": "2964084926"
  },
  "twitch/cristinini": {
@@ -50,8 +50,8 @@
   "vod": "2966162573"
  },
  "twitch/djmariio": {
-  "titulo": "DjMaRiiO (live) 2026-12-25 20:56",
-  "vivo": false,
+  "titulo": "DjMaRiiO (live) 2026-12-27 19:56",
+  "vivo": true,
   "vod": "2968584046"
  },
  "twitch/elmariana": {
@@ -75,19 +75,19 @@
   "vod": "2966828208"
  },
  "twitch/juansguarnizo": {
-  "titulo": "juansguarnizo (live) 2026-12-26 22:29",
-  "vivo": false,
+  "titulo": "juansguarnizo (live) 2026-12-27 19:56",
+  "vivo": true,
   "vod": "2969503597"
  },
  "twitch/knekro": {
-  "titulo": "knekro (live) 2026-12-26 22:29",
-  "vivo": false,
+  "titulo": "knekro (live) 2026-12-27 19:56",
+  "vivo": true,
   "vod": "2969404499"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-27 15:25",
-  "vivo": true,
-  "vod": "2969665809"
+  "vivo": false,
+  "vod": "2970121410"
  },
  "twitch/quackity": {
   "titulo": "Quackity (live) 2026-12-23 03:40",
@@ -105,23 +105,23 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-27 15:25",
+  "titulo": "TheGrefg (live) 2026-12-27 19:56",
   "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
   "titulo": "VEGETTA777 (live) 2026-12-27 15:25",
-  "vivo": true,
-  "vod": "2969486696"
+  "vivo": false,
+  "vod": "2970283523"
  },
  "twitch/willyrex": {
   "titulo": "Willyrex (live) 2026-12-27 15:25",
-  "vivo": true,
-  "vod": "2966794225"
+  "vivo": false,
+  "vod": "2970282349"
  },
  "twitch/zeling": {
   "titulo": "Zeling (live) 2026-12-27 15:25",
-  "vivo": true,
-  "vod": "2969181055"
+  "vivo": false,
+  "vod": "2970112468"
  }
 }
