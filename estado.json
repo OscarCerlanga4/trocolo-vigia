@@ -30,8 +30,8 @@
   "vod": null
  },
  "twitch/agustin51": {
-  "titulo": "agustin51 (live) 2026-12-25 20:56",
-  "vivo": false,
+  "titulo": "agustin51 (live) 2026-12-27 15:25",
+  "vivo": true,
   "vod": "2968552401"
  },
  "twitch/alexby11": {
@@ -85,8 +85,8 @@
   "vod": "2969404499"
  },
  "twitch/mixwell": {
-  "titulo": "Mixwell (live) 2026-12-26 22:29",
-  "vivo": false,
+  "titulo": "Mixwell (live) 2026-12-27 15:25",
+  "vivo": true,
   "vod": "2969665809"
  },
  "twitch/quackity": {
@@ -105,23 +105,23 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-27 08:12",
+  "titulo": "TheGrefg (live) 2026-12-27 15:25",
   "vivo": true,
   "vod": "2950016029"
  },
  "twitch/vegetta777": {
-  "titulo": "VEGETTA777 (live) 2026-12-26 18:49",
-  "vivo": false,
+  "titulo": "VEGETTA777 (live) 2026-12-27 15:25",
+  "vivo": true,
   "vod": "2969486696"
  },
  "twitch/willyrex": {
-  "titulo": "Willyrex (live) 2026-12-23 17:45",
-  "vivo": false,
+  "titulo": "Willyrex (live) 2026-12-27 15:25",
+  "vivo": true,
   "vod": "2966794225"
  },
  "twitch/zeling": {
-  "titulo": "Zeling (live) 2026-12-23 17:45",
-  "vivo": false,
+  "titulo": "Zeling (live) 2026-12-27 15:25",
+  "vivo": true,
   "vod": "2969181055"
  }
 }
