@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "RECIEN LLEGO a BAIRES - PREVIA EVENTO TOP GLOBALES AWARDS 2026-12-23 22:16",
-  "vivo": false,
+  "titulo": "DE NUEVO EN CASA 2026-12-28 21:58",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -32,7 +32,7 @@
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-27 19:56",
   "vivo": false,
-  "vod": "2970269790"
+  "vod": "2971260384"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-12 18:54",
@@ -60,8 +60,8 @@
   "vod": "2966318913"
  },
  "twitch/elxokas": {
-  "titulo": "elxokas (live) 2026-12-23 22:16",
-  "vivo": false,
+  "titulo": "elxokas (live) 2026-12-28 21:58",
+  "vivo": true,
   "vod": "2967000964"
  },
  "twitch/ibai": {
@@ -75,19 +75,19 @@
   "vod": "2966828208"
  },
  "twitch/juansguarnizo": {
-  "titulo": "juansguarnizo (live) 2026-12-27 23:33",
-  "vivo": false,
+  "titulo": "juansguarnizo (live) 2026-12-28 21:58",
+  "vivo": true,
   "vod": "2970424178"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-27 23:33",
   "vivo": false,
-  "vod": "2970335543"
+  "vod": "2971227214"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-27 15:25",
   "vivo": false,
-  "vod": "2970121410"
+  "vod": "2971250441"
  },
  "twitch/quackity": {
   "titulo": "Quackity (live) 2026-12-23 03:40",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-28 11:50",
+  "titulo": "TheGrefg (live) 2026-12-28 21:58",
   "vivo": true,
   "vod": "2950016029"
  },
