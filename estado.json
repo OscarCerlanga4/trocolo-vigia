@@ -5,8 +5,8 @@
   "vod": null
  },
  "kick/coscu": {
-  "titulo": "FLEX SATANICA CON EL EQUIPO - SACO? │ !roster 2026-12-29 04:10",
-  "vivo": false,
+  "titulo": "DESPIDIENDO EL AÑO - SACO? 2026-12-30 01:28",
+  "vivo": true,
   "vod": null
  },
  "kick/pereira7": {
@@ -15,8 +15,8 @@
   "vod": null
  },
  "kick/robleis": {
-  "titulo": "TOCA EXPRIMIR MILLONES DE LIMONES Y TERROR EN ROBLOX 💀🍋 2026-12-29 04:10",
-  "vivo": false,
+  "titulo": "DENTISTA DE UN MEGALODON Y TERROR EN ROBLOX 💀🦈 2026-12-30 01:28",
+  "vivo": true,
   "vod": null
  },
  "kick/spreen": {
@@ -31,8 +31,8 @@
  },
  "twitch/agustin51": {
   "titulo": "agustin51 (live) 2026-12-29 20:27",
-  "vivo": true,
-  "vod": "2971260384"
+  "vivo": false,
+  "vod": "2972153066"
  },
  "twitch/alexby11": {
   "titulo": "Alexby11 (live) 2026-12-12 18:54",
@@ -55,14 +55,14 @@
   "vod": "2970415387"
  },
  "twitch/elmariana": {
-  "titulo": "ElMariana (live) 2026-12-24 02:45",
-  "vivo": false,
+  "titulo": "ElMariana (live) 2026-12-30 01:28",
+  "vivo": true,
   "vod": "2971682774"
  },
  "twitch/elxokas": {
   "titulo": "elxokas (live) 2026-12-29 20:27",
-  "vivo": true,
-  "vod": "2971305198"
+  "vivo": false,
+  "vod": "2972371388"
  },
  "twitch/ibai": {
   "titulo": "ibai (live) 2026-12-05 18:23",
@@ -76,13 +76,13 @@
  },
  "twitch/juansguarnizo": {
   "titulo": "juansguarnizo (live) 2026-12-29 20:27",
-  "vivo": true,
-  "vod": "2971373882"
+  "vivo": false,
+  "vod": "2972439802"
  },
  "twitch/knekro": {
   "titulo": "knekro (live) 2026-12-29 20:27",
-  "vivo": true,
-  "vod": "2971227214"
+  "vivo": false,
+  "vod": "2972207252"
  },
  "twitch/mixwell": {
   "titulo": "Mixwell (live) 2026-12-27 15:25",
@@ -95,8 +95,8 @@
   "vod": "2966395989"
  },
  "twitch/rivers_gg": {
-  "titulo": "rivers_gg (live) 2026-12-29 04:10",
-  "vivo": false,
+  "titulo": "rivers_gg (live) 2026-12-30 01:28",
+  "vivo": true,
   "vod": "2971743668"
  },
  "twitch/rubius": {
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-29 20:27",
+  "titulo": "TheGrefg (live) 2026-12-30 01:28",
   "vivo": true,
   "vod": "2950016029"
  },
