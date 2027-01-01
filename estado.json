@@ -50,8 +50,8 @@
   "vod": "2966162573"
  },
  "twitch/djmariio": {
-  "titulo": "DjMaRiiO (live) 2026-12-27 19:56",
-  "vivo": false,
+  "titulo": "DjMaRiiO (live) 2027-01-01 03:50",
+  "vivo": true,
   "vod": "2970415387"
  },
  "twitch/elmariana": {
@@ -97,7 +97,7 @@
  "twitch/rivers_gg": {
   "titulo": "rivers_gg (live) 2026-12-30 01:28",
   "vivo": false,
-  "vod": "2972633952"
+  "vod": "2974491351"
  },
  "twitch/rubius": {
   "titulo": "Rubius (live) 2026-12-06 23:06",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2026-12-31 23:15",
+  "titulo": "TheGrefg (live) 2027-01-01 03:50",
   "vivo": true,
   "vod": "2950016029"
  },
