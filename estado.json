@@ -51,8 +51,8 @@
  },
  "twitch/djmariio": {
   "titulo": "DjMaRiiO (live) 2027-01-01 19:59",
-  "vivo": true,
-  "vod": "2970415387"
+  "vivo": false,
+  "vod": "2975072399"
  },
  "twitch/elmariana": {
   "titulo": "ElMariana (live) 2026-12-31 02:51",
@@ -105,7 +105,7 @@
   "vod": "2953085890"
  },
  "twitch/thegrefg": {
-  "titulo": "TheGrefg (live) 2027-01-01 19:59",
+  "titulo": "TheGrefg (live) 2027-01-02 01:09",
   "vivo": true,
   "vod": "2950016029"
  },
